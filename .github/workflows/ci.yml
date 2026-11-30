@@ -144,7 +144,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Vite+, Node and dependencies
-        uses: voidzero-dev/setup-vp@68f39c78aaf39be468cabd2afb09c162574c84af # v1.21.2
+        uses: voidzero-dev/setup-vp@cab1ab9eaff52d4857875f4f2c016e36af8f2c76 # v1.22.0
         with:
           node-version: "24"
           cache: true
@@ -202,7 +202,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Vite+, Node and dependencies
-        uses: voidzero-dev/setup-vp@68f39c78aaf39be468cabd2afb09c162574c84af # v1.21.2
+        uses: voidzero-dev/setup-vp@cab1ab9eaff52d4857875f4f2c016e36af8f2c76 # v1.22.0
         with:
           node-version: "24"
           cache: true
@@ -240,7 +240,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Vite+, Node and dependencies
-        uses: voidzero-dev/setup-vp@68f39c78aaf39be468cabd2afb09c162574c84af # v1.21.2
+        uses: voidzero-dev/setup-vp@cab1ab9eaff52d4857875f4f2c016e36af8f2c76 # v1.22.0
         with:
           node-version: "24"
           cache: true
@@ -321,7 +321,7 @@ jobs:
       # itself lives one level down. Pointing at the root is not a downgrade to
       # reject; it is an action that cannot start.
       - name: Scan the lockfile for known advisories
-        uses: google/osv-scanner-action/osv-scanner-action@a345acffa64b0eaede81a3d9aae6141214d9c8fc # v2.6.0
+        uses: google/osv-scanner-action/osv-scanner-action@32d3cd482bdadfb38b186c0ad1b031902d55d932 # v2.7.1
         with:
           scan-args: |-
             scan source
@@ -330,7 +330,7 @@ jobs:
             --format=table
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           enable-cache: true
 
